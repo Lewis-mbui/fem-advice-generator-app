@@ -15,15 +15,23 @@
   <body>
     <main class="container">
       <header>Advice #117</header>
-      <p>
+      <p class="quote">
         It is easy to sit up and take notice, what's difficult is getting up and
         taking action.
       </p>
-      <picture>
-        <img src="/assets/images/pattern-divider-mobile.svg" alt="" />
+      <picture class="divider-container">
+        <source
+          media="(width >= 400px)"
+          srcset="/assets/images/pattern-divider-desktop.svg"
+        />
+        <img
+          src="/assets/images/pattern-divider-mobile.svg"
+          alt=""
+          class="divider"
+        />
       </picture>
       <div class="dice-container">
-        <img src="/assets/images/icon-dice.svg" alt="" />
+        <img src="/assets/images/icon-dice.svg" alt="" class="dice" />
       </div>
     </main>
   </body>
